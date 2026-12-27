@@ -1,0 +1,29 @@
+name: WeatherHome USB
+version: "0.1.0"
+slug: weatherhome_usb
+description: Cotech FT0203A USB to MQTT with optional weather uploads
+arch: [amd64, aarch64]
+startup: application
+boot: auto
+devices:
+  - /dev/hidraw0
+services:
+  - mqtt:want
+options:
+  device: /dev/hidraw0
+  timezone: UTC
+  wu_enabled: false
+  wu_id: ""
+  wu_key: ""
+  wc_enabled: false
+  wc_id: ""
+  wc_key: ""
+schema:
+  device: str
+  timezone: str
+  wu_enabled: bool
+  wu_id: str?
+  wu_key: password?
+  wc_enabled: bool
+  wc_id: str?
+  wc_key: password?
