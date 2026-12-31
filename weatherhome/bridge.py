@@ -22,7 +22,7 @@ FIELDS = {
     "irh": ("Indoor humidity", "humidity", "%"),
     "rel": ("Relative pressure", "atmospheric_pressure", "hPa"),
     "abs": ("Absolute pressure", "atmospheric_pressure", "hPa"),
-    "dir": ("Wind direction", None, "°"),
+    "dir": ("Wind direction", "wind_direction", "°"),
     "wind": ("Wind speed", "wind_speed", "km/h"),
     "gust": ("Wind gust", "wind_speed", "km/h"),
     "rain1": ("Rain 1 h", "precipitation", "mm"),
